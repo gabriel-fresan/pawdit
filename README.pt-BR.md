@@ -1,4 +1,4 @@
-# pawdit >:3
+# Pawdit
 
 **P**aranoid **A**dmin's **W**eekly **D**igest of **I**ssues & **T**hreats
 
